@@ -1,0 +1,83 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: o;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+  
+  .text-input .to-text {
+    border-radius: 0px;
+    border-left: 2px solid #ccc;
+  }  
+
+  .controls,
+  li,
+  .icons,
+  .icons i {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  
+  .text-input textarea::-webkit-scrollbar-track,
+  .controls .row select::-webkit-scrollbar-track {
+    background: #fff;
+  }
+  
+  .text-input textarea::-webkit-scrollbar-thumb {
+    background: #ddd;
+    border-radius: 8px;
+  }
+  
+  .controls .row select::-webkit-scrollbar-thumb {
+    background: #999;
+    border-radius: 8px;
+    border-right: 2px solid #ffffff;
+  }
+  
+  .controls .exchange {
+    transition: transform 0.2s ease;
+  }
+  
+  .controls i:active {
+    transform: scale(0.9);
+  }
+  
+  @media (max-width: 660px) {
+    .container {
+      padding: 20px;
+    }
+  
+    .wrapper .text-input {
+      flex-direction: column;
+    }
+  
+    .text-input .to-text {
+      border-left: 0px;
+      border-top: 1px solid #ccc;
+    }
+  
+    .text-input textarea {
+      height: 200px;
+    }
+  
+    .controls .row .icons {
+      display: none;
+    }
+  
+    .container button {
+      padding: 13px;
+      font-size: 16px;
+    }
+  
+    .controls .row select {
+      font-size: 16px;
+    }
+  
+    .controls .exchange {
+      font-size: 14px;
+    }
+  }
+

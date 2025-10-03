@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+  <meta charset="utf-8">
+  <title>Language Translator APP</title>
+  <link rel="stylesheet" href="style.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Font Awesome CDN Link for Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" />
+  <script src="https://cdn.tailwindcss.com"></script>
+
+</head>
+
+<body class="flex items-center justify-center px-[10px] min-h-screen bg-[#344f68]">
+
+  <div class="container max-w-[690px] w-full bg-[#fff] p-[30px] rounded-md shadow-xl">
+    <div class="wrapper rounded border-2 border-[#ccc]">
+      <div class="text-input flex border-b-2 border-[#ccc]">
+        <textarea spellcheck="false" 
+                  class="from-text h-60 w-full border-none outline-none resize-none bg-none text-lg py-2 px-3 rounded [&::-webkit-scrollbar]:w-1 [&::-webkit-scrollbar-thumb]:bg-[#ddd] [&::-webkit-scrollbar-thumb]:rounded-lg" placeholder="Enter text">
+        </textarea>
+        <textarea spellcheck="false" 
+                  readonly disabled 
+                  class="to-text h-60 w-full border-none outline-none resize-none bg-none text-lg py-2 px-3 rounded placeholder:text-[#b7b6b6] [&::-webkit-scrollbar]:w-1 [&::-webkit-scrollbar-thumb]:bg-[#ddd] [&::-webkit-scrollbar-thumb]:rounded-lg" 
+                  placeholder="Translation">
+        </textarea>
+      </div>
+      <ul class="controls list-none py-3 px-4">
+        <li class="row from">
+          <div class="icons w-[38%] pr-4 borser-l-2 border-[#ccc]">
+            <i id="from" class="fas fa-volume-up w-12 text-[#adadad] text-sm cursor-pointer justify-center"></i>
+            <i id="from" class="fas fa-copy text-[#adadad] text-sm cursor-pointer justify-center"></i>
+          </div>
+          <select class="text-[#333] border-none outline-none text-lg bg-none pl-1 [&::-webkit-scrollbar]:w-2"></select>
+        </li>
+        <li class="exchange text-[#adadad] cursor-pointer text-base "><i class="fas fa-exchange-alt"></i></li>
+        <li class="row to">
+          <select class="text-[#333] border-none outline-none text-lg bg-none pl-1 [&::-webkit-scrollbar]:w-2"></select>
+          <div class="icons w-[38%] pl-4 borser-l-2 border-[#ccc]">
+            <i id="to" class="fas fa-volume-up w-12 text-[#adadad] text-sm cursor-pointer justify-center"></i>
+            <i id="to" class="fas fa-copy text-[#adadad] text-sm cursor-pointer justify-center"></i>
+          </div>
+        </li>
+      </ul>
+    </div>
+    <button class="w-full p-3 outline-none border-none text-[#fff] cursor-pointer mt-5 text-base rounded-md bg-[#06283D]">Translate Text</button>
+  </div>
+
+  <script src="countries.js"></script>
+  <script src="index.js"></script>
+
+</body>
+
+</html>
